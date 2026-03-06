@@ -25,7 +25,7 @@ Open your terminal or Anaconda Prompt and run the following command to create a 
 
 ### 2. Activate env and install dependencies
 ```bash
-git clone [https://github.com/Joe-Naz01/advanced_dl.git](https://github.com/Joe-Naz01/advanced_dl.git)
+git clone https://github.com/Joe-Naz01/advanced_dl.git
 cd advanced_dl
 
 conda create -n nlp_advanced python=3.11 -y
